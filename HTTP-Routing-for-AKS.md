@@ -45,6 +45,7 @@ _Note: usage of subscription id not required if only having one subscription_
 * Log for troubleshoot
 
 `kubectl logs -f deploy/addon-http-application-routing-external-dns -n kube-system`
+
 `kubectl logs -f deploy/addon-http-application-routing-nginx-ingress-controller -n kube-system`
 
 ## Deploying party clippy app from [https://r.j3ss.co/](https://r.j3ss.co/) docker image
