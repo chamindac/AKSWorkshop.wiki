@@ -21,8 +21,11 @@ _Note: usage of subscription id not required if only having one subscription_
 * Check for http application routing resources with below command
 
 `kubectl get deployments --namespace kube-system`
+
 `kubectl get services --namespace kube-system`
+
 `kubectl get configmaps --namespace kube-system`
+
 `kubectl get secrets --namespace kube-system`
 
 
@@ -38,8 +41,11 @@ _Note: usage of subscription id not required if only having one subscription_
 * Check http application routing resources with below command
 
 `kubectl get deployments --namespace kube-system`
+
 `kubectl get services --namespace kube-system`
+
 `kubectl get configmaps --namespace kube-system`
+
 `kubectl get secrets --namespace kube-system`
 
 * Log for troubleshoot
@@ -72,8 +78,11 @@ Check the party clippy url in the browser and it is not working any more.
 * Check http application routing resources 
 
 `kubectl get deployments --namespace kube-system`
+
 `kubectl get services --namespace kube-system`
+
 `kubectl get configmaps --namespace kube-system`
+
 `kubectl get secrets --namespace kube-system`
 
 * Delete http routing addon resources to clean up cluster. Repeat for all http routing resources
