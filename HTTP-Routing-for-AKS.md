@@ -20,4 +20,12 @@ _Note: usage of subscription id not required if only having one subscription_
 
 `kubectl get nodes`
 
+## Deploying party clippy app from [https://r.j3ss.co/](https://r.j3ss.co/) docker image
+* Download [yaml file here](https://github.com/chamindac/AKSWorkshop/blob/master/httpRouting/partyclippy.yml) to c:\temp folder in your hard drive.
+* Copy dnszone name from auto created resource group in Azure portal for AKS cluster
+
+![dnzone](https://photos.google.com/search/_tra_/photo/AF1QipOPauuLwTG_O5Rcg9A3mjYlJm0zsX0o-Qgmtl5I)
+
+replace `<CLUSTER_SPECIFIC_DNS_ZONE>` with the dns zone name in the downloaded yaml file.
+
 
