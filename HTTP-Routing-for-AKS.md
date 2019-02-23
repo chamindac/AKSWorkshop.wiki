@@ -14,3 +14,10 @@ _Note: usage of subscription id not required if only having one subscription_
 * Enable http routing in AKS cluster
 
 `az aks enable-addons -a http_application_routing -n 'clustername' -g 'resourcegroupname' --subscription "subscription id or name"`
+* Connecting to AKS cluster (_kubectl should have been setup by now. If not refer [connect to cluster](https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough#connect-to-the-cluster)_)
+
+`az aks get-credentials n 'clustername' -g 'resourcegroupname' --subscription "subscription id or name"`
+
+`kubectl get nodes`
+
+
