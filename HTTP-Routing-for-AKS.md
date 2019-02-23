@@ -65,7 +65,7 @@ _Note: usage of subscription id not required if only having one subscription_
 
 `kubectl apply -f partyclippy.yml`
 
-* Open a browser and use http://party-clippy.dnszonename  to view the app
+* Open a browser and use http://party-clippy.dnszonename  to view the app (_It may take couple of minutes to get the app ready in cluster_)
 ![party clippy](https://github.com/chamindac/AKSWorkshop/blob/master/httpRouting/partyclippy.png)
 
 ## Removing http routing
