@@ -28,4 +28,22 @@
 
 * Move to Additional settings
 
+* Under additional settings give following details.
+1. If you are going to create a new DevOps oragnization,select Yes and give organization details.otherwise select No.
+2. Give the resource group
+3. Select Application insight location - select region
+4. Select Kubernetes version 
+5. Select number of nodes in the cluster
+6. Select Node size
+7. Select Log Analytics location
+8. Give name for the container registry
+9. Select container registry SKU
+10. Select container registry location
+
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Azure%20DevOps%20Project/AdditionalSettings.png" height="700" width="400">
+
+* Click Ok and click Done
+
+* After deployment completed goto DevOps organization and you would be able to find newly created DevOps project
+
 
