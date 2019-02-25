@@ -52,3 +52,11 @@
 * To stop the container execute `docker stop _containerid_`.
 
 <img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/stopcontainer.png" height="150" width="1800">
+
+## Add the code to Azure Git repo
+* To prevent adding unwanted local files such as package content or built files in bin, obj folders lets add a gitignore file. Generating gitignore file in vscode is possible by executing `Generate .gitignore File` in Command Palette. Make sure to select visualstudiocode, windows and aspnetcore. Then click OK to generate the .gitignore file.
+* Commit the code providing a comment.
+
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/CommitAll.png" height="400" width="350">
+
+* Push the code by clicking Push. 
