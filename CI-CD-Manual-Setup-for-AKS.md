@@ -1,7 +1,6 @@
 # Setting UP CI/CD for AKS - Manually
 
 ## Get the Dev Env ready
-* Install Chrome browser and add [the extension for file download in GitHub](https://chrome.google.com/webstore/detail/enhanced-github/anlikcnbgdeidpacdbdljnabclhahhmd/related)
 * Setup [docker for windows](https://docs.docker.com/docker-for-windows/install/) community edition with Linux containers.
 * Install git for windows [Download git for windows](https://git-scm.com/download/win)
 * Install [https://code.visualstudio.com/download](vscode)
@@ -55,7 +54,7 @@
 <img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/stopcontainer.png" height="150" width="1800">
 
 ## Add the code to Azure Git repo
-* Add the two yaml files ([Deploy yaml](https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/AKSDemoDeploy.yml), [Namespace yaml](https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/AKSDemoNamespace.yml)) to the project code folder, enable deployment to AKS by defining a release pipeline.
+* Add the two yaml files ([Deploy yaml](https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/AKSDemoDeploy.yml), [Namespace yaml](https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/AKSDemoNamespace.yml)) to the project code folder, enable deployment to AKS by defining a release pipeline. Get the raw file content from GitHub and create files with same names AKSDemoDeploy.yml and AKSDemoNamespace.yml.
 * To prevent adding unwanted local files such as package content or built files in bin, obj folders lets add a gitignore file. Generating gitignore file in vscode is possible by executing `Generate .gitignore File` in Command Palette. Make sure to select visualstudiocode, windows and aspnetcore. Then click OK to generate the .gitignore file.
 * Commit the code providing a comment.
 
@@ -64,4 +63,7 @@
 * Push the code by clicking Push. 
 
 ## Create a build pipeline
-* Download [build template file from here](https://github.com/chamindac/AKSWorkshop/tree/master/Manual%20CICD%20for%20AKS).
+* Copy row content of [build template file AKS-CI.json from here](https://github.com/chamindac/AKSWorkshop/tree/master/Manual%20CICD%20for%20AKS) and create a file named AKS-CI.json.
+* Follow the instructions in [the post here](https://chamindac.blogspot.com/2019/01/copying-build-definition-to-another.html) and replace the value 2f3e3d6e-6b7d-46cb-b65a-27c396261aff all occurrences with the team project key of your team project, using a notepad. Then save the AKS-CI.json and import the build definition to your team project.
+*
+
