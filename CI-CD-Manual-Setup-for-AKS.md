@@ -64,6 +64,11 @@
 
 ## Create a build pipeline
 * Copy row content of [build template file AKS-CI.json from here](https://github.com/chamindac/AKSWorkshop/tree/master/Manual%20CICD%20for%20AKS) and create a file named AKS-CI.json.
-* Follow the instructions in [the post here](https://chamindac.blogspot.com/2019/01/copying-build-definition-to-another.html) and replace the value 2f3e3d6e-6b7d-46cb-b65a-27c396261aff all occurrences with the team project key of your team project, using a notepad. Then save the AKS-CI.json and import the build definition to your team project.
-*
+* Follow the instructions in [the post here](https://chamindac.blogspot.com/2019/01/copying-build-definition-to-another.html) and replace the value be283114-c5da-4df5-be57-86ac200da20f all occurrences with the team project key of your team project, using a notepad. Then save the AKS-CI.json and import the build definition to your team project.
+* In the imported definition change the agent pool to Ubuntu 1604.
 
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/buildchangeagent.png" height="400" width="350">
+
+* Add your Azure subscription to Docker build and Docker push steps and select the container registry you have created with Azure DevOps projects exercise.
+
+* Save the build definition and queue it.
