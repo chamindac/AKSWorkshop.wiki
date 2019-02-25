@@ -49,6 +49,6 @@
 
 * Run `docker container ls` to view the running containers
 * In a browser type http://localhost:8090 to view the web app running in the container.
-* To stop the container execute `docker stop _containid_`.
+* To stop the container execute `docker stop _containerid_`.
 
-<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/stopcontainer.png" height="200" width="1800">
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/stopcontainer.png" height="150" width="1800">
