@@ -75,4 +75,4 @@
 
 ## Create a rellease pipeline
 * Copy row content of [release template file AKS-CD.json from here](https://github.com/chamindac/AKSWorkshop/tree/master/Manual%20CICD%20for%20AKS) and create a file named AKS-CD.json.
-* Follow the instructions in [the post here](https://chamindac.blogspot.com/2019/01/copying-build-definition-to-another.html) and replace the value be283114-c5da-4df5-be57-86ac200da20f all occurrences with the team project key of your team project, using a notepad. Then save the AKS-CD.json and import the release definition to your team project.
+* Follow the instructions in [the post here](https://chamindac.blogspot.com/2019/01/copying-build-definition-to-another.html) and replace the value 2f3e3d6e-6b7d-46cb-b65a-27c396261aff all occurrences with the team project key of your team project, using a notepad. Then save the AKS-CD.json and import the release definition to your team project.
