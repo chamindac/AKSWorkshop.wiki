@@ -70,5 +70,5 @@
 <img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/buildchangeagent.png" height="400" width="500">
 
 * Add your Azure subscription to Docker build and Docker push steps and select the container registry you have created with Azure DevOps projects exercise.
-
 * Save the build definition and queue it.
+* Once the build done inspect the container registry and you would see the built docker image is added their tagged with the build id.
