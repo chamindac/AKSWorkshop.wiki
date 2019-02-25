@@ -72,3 +72,7 @@
 * Add your Azure subscription to Docker build and Docker push steps and select the container registry you have created with Azure DevOps projects exercise.
 * Save the build definition and queue it.
 * Once the build done inspect the container registry and you would see the built docker image is added their tagged with the build id.
+
+## Create a rellease pipeline
+* Copy row content of [release template file AKS-CD.json from here](https://github.com/chamindac/AKSWorkshop/tree/master/Manual%20CICD%20for%20AKS) and create a file named AKS-CD.json.
+* Follow the instructions in [the post here](https://chamindac.blogspot.com/2019/01/copying-build-definition-to-another.html) and replace the value be283114-c5da-4df5-be57-86ac200da20f all occurrences with the team project key of your team project, using a notepad. Then save the AKS-CD.json and import the release definition to your team project.
