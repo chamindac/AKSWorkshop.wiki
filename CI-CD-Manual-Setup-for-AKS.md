@@ -11,7 +11,7 @@
 
 ## Create ASP.NET Core project
 * Create a Team Project in Azure DevOps with a Git repo
-* In vscode Command Platte execute command git clone and provide the clone url of the Azure DevOps Git repo
+* In vscode Command Platte execute command `Git: Clone` and provide the clone url of the Azure DevOps Git repo
 * Once prompted Open Repository in vscode
 * In a Terminal window in vs code execute below command to create new ASP.NET Core project. 
 
@@ -21,5 +21,34 @@
 `dotnet build`
 
 `dotnet run`
-![dotnet run](https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/dotnetrun.png)
-* 
+
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/dotnetrun.png" height="200" width="500">
+
+* Open a browser and browse http://localhost:5000 . This might show an error. View details and click Go on to the web page and you would be able to see the web app running.
+* Press Ctrl+C to stop web app.
+
+## Enabling docker 
+* In the Command Palette execute below command to add a docker file to the web app project.
+
+`Docker: Add Docker Files to Workspace`
+* Then select below when prompted
+1. ASP.NET Core
+2. Linux
+3. keep port as 80 and press enter
+
+* In the Terminal window type below command to build the web app as a Docker image. -t here says to tag the image.
+
+`docker build -t akswebapp01 .`
+* Use below command to see the image built. The image is tagged as latest.
+
+`docker image ls`
+
+* Once the build completed you can run the web app with below command as a docker container to test it locally. -d here says to run container in detach mode. and -p says to publish the exposed ports to the host.
+
+`docker run -d -p 8090:80 akswebapp01`
+
+* Run `docker container ls` to view the running containers
+* In a browser type http://localhost:8090 to view the web app running in the container.
+* To stop the container execute `docker stop _containid_`.
+
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/stopcontainer.png" height="200" width="1200">
