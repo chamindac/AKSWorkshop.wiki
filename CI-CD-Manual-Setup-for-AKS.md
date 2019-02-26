@@ -76,3 +76,19 @@
 ## Create a rellease pipeline
 * Copy row content of [release template file AKS-CD.json from here](https://github.com/chamindac/AKSWorkshop/tree/master/Manual%20CICD%20for%20AKS) and create a file named AKS-CD.json.
 * Follow the instructions in [the post here](https://chamindac.blogspot.com/2019/01/copying-build-definition-to-another.html) and replace the value 2f3e3d6e-6b7d-46cb-b65a-27c396261aff all occurrences with the team project key of your team project, using a notepad. Then save the AKS-CD.json and import the release definition to your team project.
+* Remove the two artifacts in the pipeline and Add the new build as an artifact with continuous deployment enabled.
+* Add the team project git repo as an artifact.
+* In the variables tab change the ACR variable value to use the Azure Container Registry log on server. You can copy it from Azure portal in overview page of the Azure Container Registry. Other variable values you do not have to change as long as you are using the build definition created earlier with the given instructions as artifact in the release pipeline.
+
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/acrloginserver.jpg" height="200" width="1000">
+
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/relvariables.jpg" height="400" width="600">
+
+* As the agent to execute release steps select hosted vs 2017 pool.
+* In the replace tokens step select the git repo artifact path which contains the yaml files (AKSDemoDeploy.yml, AKSDemoNamespace.yml).
+
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/replacetokens.jpg" height="600" width="600">
+
+* In the kubectl apply Namespace step, select the Azure subscription and select the kubernetes cluster and the resource group of the kubernetes cluster.
+
+
