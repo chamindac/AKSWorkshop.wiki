@@ -89,6 +89,23 @@
 
 <img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/replacetokens.jpg" height="600" width="600">
 
-* In the kubectl apply Namespace step, select the Azure subscription and select the kubernetes cluster and the resource group of the kubernetes cluster.
+* In the kubectl apply Namespace step, select the Azure subscription and select the kubernetes cluster and the resource group of the kubernetes cluster. Make sure to keep namespace empty as this is the step creating namespace if it is not existing.
 
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/namespacekubcluster.jpg" height="600" width="600">
 
+* Change the path to the AKSDemoNamespace.yml in your repo added as artifact to the release pipeline. Expand the secrets and select the Azure sbscription and the container registry. You can keep the secret empty.
+
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/namespacesecret.jpg" height="600" width="600">
+
+* In the kubectl apply step, select Azure subscription cluster name and resource group of the cluster. Make sure the namespace variable is used.
+
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/kubapplycluster.jpg" height="600" width="600">
+
+* Change the path to the AKSDemoDeploy.yml in your repo added as artifact to the release pipeline. Expand the secrets and select the Azure subscription and the container registry. make sure to provide the secret variable here to enable the pod deployment to access image in Azure container registry.
+
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/kubapplysecret.jpg" height="600" width="600">
+
+* Save and create a release.
+* Once release completed use the Kuberenetes dashboard and select the demodev namespace. You would see the web app is running and you can verify accessing it using the external endpoint.
+
+<img src="https://github.com/chamindac/AKSWorkshop/blob/master/Manual%20CICD%20for%20AKS/kubservice.jpg" height="400" width="1200">
