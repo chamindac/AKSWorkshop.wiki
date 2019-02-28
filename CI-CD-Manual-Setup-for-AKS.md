@@ -2,11 +2,11 @@
 
 ## Create AKS Cluster and Azure Container Registry
 
-```az group create -n 'cmbaksrg01' -l 'centralus' --subscription  "79ed27b4-3346-42b2-952c-055955487701"```
+```az group create -n 'cmbaksrg01' -l 'centralus' --subscription  "subscription id or name"```
 
-```az acr create -n 'cmbaksacr01' -g 'cmbaksrg01' -l 'centralus' --sku basic --subscription  "79ed27b4-3346-42b2-952c-055955487701"```
+```az acr create -n 'cmbaksacr01' -g 'cmbaksrg01' -l 'centralus' --sku basic --subscription  "subscription id or name"```
 
-```az aks create -n 'cmbaks01' -g 'cmbaksrg01' -l 'centralus' --subscription  "79ed27b4-3346-42b2-952c-055955487701"```
+```az aks create -n 'cmbakscluster01' -g 'cmbaksrg01' -l 'centralus' --disable-rbac --subscription  "subscription id or name"```
 
 ## Get the Dev Env ready
 * Setup [docker for windows](https://docs.docker.com/docker-for-windows/install/) community edition with Linux containers.
