@@ -1,5 +1,13 @@
 # Setting UP CI/CD for AKS - Manually
 
+## Create AKS Cluster and Azure Container Registry
+
+```az group create -n 'cmbaksrg01' -l 'centralus' --subscription  "79ed27b4-3346-42b2-952c-055955487701"```
+
+```az acr create -n 'cmbaksacr01' -g 'cmbaksrg01' -l 'centralus' --sku basic --subscription  "79ed27b4-3346-42b2-952c-055955487701"```
+
+```az aks create -n 'cmbaks01' -g 'cmbaksrg01' -l 'centralus' --subscription  "79ed27b4-3346-42b2-952c-055955487701"```
+
 ## Get the Dev Env ready
 * Setup [docker for windows](https://docs.docker.com/docker-for-windows/install/) community edition with Linux containers.
 * Install git for windows [Download git for windows](https://git-scm.com/download/win)
