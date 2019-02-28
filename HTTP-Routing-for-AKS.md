@@ -10,7 +10,7 @@ _Note: usage of subscription id not required if only having one subscription_
 
 `az group create -n 'resourcegroupname' -l 'location' --subscription "subscription id or name"` - Creating resource group
 
-`az aks create -n 'clustername' -g 'resourcegroupname' -l 'location' --subscription "subscription id or name"` - create AKS cluster
+`az aks create -n 'clustername' -g 'resourcegroupname' -l 'location' --disable-rbac --subscription "subscription id or name"` - create AKS cluster
 
 * Connecting to AKS cluster (_kubectl should have been setup by now. If not refer [connect to cluster](https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough#connect-to-the-cluster)_)
 
